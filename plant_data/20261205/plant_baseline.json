@@ -1,0 +1,30 @@
+{
+ "created": "2026-12-05T14:05:26+09:00",
+ "n": 8,
+ "hue": [
+  33,
+  85
+ ],
+ "sat_min": 60,
+ "val_min": 60,
+ "plants": [
+  {
+   "plant_id": 1,
+   "green_mean": 0.59,
+   "green_std": 0.0002,
+   "threshold": 0.04
+  },
+  {
+   "plant_id": 2,
+   "green_mean": 0.5602,
+   "green_std": 0.0003,
+   "threshold": 0.04
+  },
+  {
+   "plant_id": 3,
+   "green_mean": 0.4952,
+   "green_std": 0.0001,
+   "threshold": 0.04
+  }
+ ]
+}
